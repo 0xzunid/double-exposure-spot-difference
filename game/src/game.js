@@ -243,16 +243,18 @@ export class DoubleExposure {
     c.textAlign = 'left';
     c.fillStyle = GOLD;
     c.font = '700 30px Georgia, "Times New Roman", serif';
-    c.fillText('DOUBLE EXPOSURE', 36, 36);
+    c.fillText('DOUBLE EXPOSURE', 36, 30);
     c.fillStyle = DIM;
     c.font = 'italic 15px Georgia, serif';
-    c.fillText('the archivist’s pairs — spot what the second exposure changed', 38, 64);
+    c.fillText('the archivist’s pairs — spot what the second exposure changed', 38, 55);
+    // Scene name and note stack in the left column: side by side they ran
+    // under the centred counter pips (y 92, x ~563-717) and overlapped them.
     c.fillStyle = INK;
     c.font = '600 19px Georgia, serif';
-    c.fillText(scene(g).name, 38, 94);
+    c.fillText(scene(g).name, 38, 81);
     c.fillStyle = DIM;
-    c.font = 'italic 14px Georgia, serif';
-    c.fillText(scene(g).note, 38 + c.measureText(scene(g).name).width + 34, 95);
+    c.font = 'italic 13px Georgia, serif';
+    c.fillText(scene(g).note, 38, 104);
 
     // the counter the whole game turns on
     const left = remaining(g);
